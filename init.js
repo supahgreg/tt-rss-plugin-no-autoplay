@@ -4,9 +4,6 @@ require(['dojo/_base/kernel', 'dojo/ready'], function  (dojo, ready) {
 	function pause(vid) {
 		vid.removeAttribute("autoplay");
 		vid.pause();
-		vid.onclick = () => {
-			this.paused ? this.play() : this.pause();
-		}
 	}
 
 	function pause_all(row) {
